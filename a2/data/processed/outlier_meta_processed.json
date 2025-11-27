@@ -1,0 +1,29 @@
+{
+  "train_file": "data\\processed\\train_processed_supervised.csv",
+  "test_file": "data\\processed\\test_processed_supervised.csv",
+  "output_file": "data\\processed\\dataset_with_anomaly_scores_processed.csv",
+  "n_train": 199364,
+  "n_test": 85443,
+  "iforest": {
+    "roc_auc": 0.9444878109835025,
+    "pr_auc_ap": 0.169796361136424,
+    "threshold": 0.13396436018403013,
+    "precision": 0.26380368098159507,
+    "recall": 0.2905405405405405,
+    "f1": 0.27652733069087376
+  },
+  "lof": {
+    "roc_auc": 0.6832018606331285,
+    "pr_auc_ap": 0.008719906193206655,
+    "threshold": 2.6492343565695244,
+    "precision": 0.041884816753926704,
+    "recall": 0.05405405405405406,
+    "f1": 0.04719763962603876,
+    "n_neighbors": 35
+  },
+  "notes": [
+    "Ölçekleme yok; skor yönleri normalize: yüksek skor = daha anomali.",
+    "Eşikler PR eğrisinde F1'i maksimize eden noktadan seçildi.",
+    "Skorlar train+test için üretildi; testte alarm etiketleri yazıldı."
+  ]
+}
